@@ -1,8 +1,8 @@
-# Quarasal Upsilon
+# Upsilon
 
 > *Advancing Healthcare Through Science and Innovation.*
 
-Quarasal Upsilon is the medical, pharmaceutical, biotechnology, and health technology research division of the Quarasal ecosystem.
+Upsilon is the medical, pharmaceutical, biotechnology, and health technology research division of the Quarasal ecosystem.
 
 Our long-term vision is to establish a research institute dedicated to advancing medicine through scientific discovery, technological innovation, interdisciplinary collaboration, and evidence-based healthcare solutions.
 
@@ -94,6 +94,6 @@ Upsilon aims to collaborate with:
 
 > *Science for Health. Innovation for Humanity.*
 
-**Quarasal Upsilon**
+**Upsilon**
 
 *Medical • Pharmaceutical • Biotechnology • Health Technology*
